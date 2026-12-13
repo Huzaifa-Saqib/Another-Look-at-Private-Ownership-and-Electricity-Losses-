@@ -18,7 +18,7 @@ Code and data for a study of divestiture and electricity transmission and distri
 Python 3.14, with these packages:
 
 ```
-pip install numpy pandas openpyxl statsmodels linearmodels matplotlib seaborn csdid diff-diff
+pip install numpy==2.5.3 pandas==2.3.3 openpyxl==3.1.5 statsmodels==0.15.0 linearmodels==7.1 matplotlib==3.11.2 seaborn==0.13.2 csdid==0.4.5 diff-diff==4.1.0
 ```
 
 ## How to run
