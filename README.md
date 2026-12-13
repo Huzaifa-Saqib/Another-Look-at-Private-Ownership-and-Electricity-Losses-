@@ -1,0 +1,47 @@
+# Another Look at Private Ownership and Electricity Losses: A Staggered Difference-in-Differences Approach
+
+Code and data for a study of divestiture and electricity transmission and distribution losses in developing countries.
+
+## Files
+
+| File | Description |
+|---|---|
+| `merge.py` | Cleans and merges the raw data, and creates `main.csv` |
+| `main.py` | Runs the analysis and produces the results and graphs |
+| `ppi.xlsx` | World Bank Private Participation in Infrastructure (PPI) data |
+| `wdi.xlsx` | World Bank World Development Indicators (WDI) data |
+| `wgi.csv` | World Bank Worldwide Governance Indicators (WGI) data |
+| `main.csv` | Merged dataset created by `merge.py` |
+
+## Requirements
+
+Python 3.14, with these packages:
+
+```
+pip install numpy pandas openpyxl statsmodels linearmodels matplotlib seaborn csdid diff-diff
+```
+
+## How to run
+
+Keep all files in the same folder, then run:
+
+```
+python merge.py
+python main.py
+```
+
+Graphs open in separate windows. Close each one to continue.
+
+## Methods
+
+- Pooled OLS and two-way fixed effects
+- Goodman-Bacon decomposition
+- Callaway and Sant'Anna difference-in-differences
+- Splits by Control of Corruption and Regulatory Quality
+- Robustness check using any private participation
+
+## Data sources
+
+- PPI: https://ppi.worldbank.org/
+- WDI: https://databank.worldbank.org/source/world-development-indicators
+- WGI: https://www.worldbank.org/en/publication/worldwide-governance-indicators
