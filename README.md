@@ -45,3 +45,6 @@ Graphs open in separate windows. Close each one to continue.
 - PPI: https://ppi.worldbank.org/
 - WDI: https://databank.worldbank.org/source/world-development-indicators
 - WGI: https://www.worldbank.org/en/publication/worldwide-governance-indicators
+
+## DOI
+https://dx.doi.org/10.2139/ssrn.7839578
